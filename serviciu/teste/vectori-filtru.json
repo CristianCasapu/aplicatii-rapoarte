@@ -1,0 +1,23 @@
+{
+  "explicatie": "Exemple comune pentru serviciu și pentru aplicații. Toate datele sunt inventate.",
+  "cazuri": [
+    ["scrie-mi la ion.pop@exemplu.ro te rog", "scrie-mi la [eliminat] te rog"],
+    ["sunt 0712345678", "sunt [eliminat]"],
+    ["sună la 0712 345 678 azi", "sună la [eliminat] azi"],
+    ["0712.345.678", "[eliminat]"],
+    ["+40 712 345 678", "[eliminat]"],
+    ["0040712345678", "[eliminat]"],
+    ["(021) 312 34 56", "[eliminat]"],
+    ["+44 20 7946 0958", "[eliminat]"],
+    ["CNP 1900101221144 greșit", "CNP [eliminat] greșit"],
+    ["RO49AAAA1B31007593840000", "[eliminat]"],
+    ["cont RO49 AAAA 1B31 0075 9384 0000, gata", "cont [eliminat], gata"],
+    ["contract 123456789", "contract [eliminat]"],
+    ["două: a@b.ro și 0712345678", "două: [eliminat] și [eliminat]"],
+    ["secțiuni 1,5 2,5 4 6 10 16 25 35 mm²", "secțiuni 1,5 2,5 4 6 10 16 25 35 mm²"],
+    ["pe 25.12.2026 13:20, versiunea 1.3.100", "pe 25.12.2026 13:20, versiunea 1.3.100"],
+    ["siguranță C16, 230 V, 12345678 pași", "siguranță C16, 230 V, 12345678 pași"],
+    ["Pixel 9, Android 16, ecran 1080x2400", "Pixel 9, Android 16, ecran 1080x2400"],
+    ["curenți 0.03 0.35 0.5 0.75 1 1.5 A", "curenți 0.03 0.35 0.5 0.75 1 1.5 A"]
+  ]
+}

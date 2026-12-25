@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aplicatii-rapoarte",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "raport.cristiancasapu.ro", "custom_domain": true }],
+  "durable_objects": { "bindings": [{ "name": "REGISTRU", "class_name": "RegistruDurabil" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["RegistruDurabil"] }],
+  // OPRIT: "da" oprește primirea rapoartelor. Cheia GITHUB_TOKEN se pune cu `wrangler secret put`.
+  "vars": { "GITHUB_REPO": "CristianCasapu/aplicatii-rapoarte", "OPRIT": "nu" }
+}

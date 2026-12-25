@@ -1,0 +1,14 @@
+{
+  "name": "aplicatii-rapoarte-serviciu",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test --disable-warning=ExperimentalWarning teste/*.test.js",
+    "cap-coada": "node teste/cap-coada.js",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}
