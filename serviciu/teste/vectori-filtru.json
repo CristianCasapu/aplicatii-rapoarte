@@ -18,6 +18,24 @@
     ["pe 25.12.2026 13:20, versiunea 1.3.100", "pe 25.12.2026 13:20, versiunea 1.3.100"],
     ["siguranță C16, 230 V, 12345678 pași", "siguranță C16, 230 V, 12345678 pași"],
     ["Pixel 9, Android 16, ecran 1080x2400", "Pixel 9, Android 16, ecran 1080x2400"],
-    ["curenți 0.03 0.35 0.5 0.75 1 1.5 A", "curenți 0.03 0.35 0.5 0.75 1 1.5 A"]
+    ["curenți 0.03 0.35 0.5 0.75 1 1.5 A", "curenți 0.03 0.35 0.5 0.75 1 1.5 A"],
+    ["sună la 0712 345 678 10 prize", "sună la [eliminat] 10 prize"],
+    ["0712 345 678. 25 de prize", "[eliminat]. 25 de prize"],
+    ["0712.345.678 25.12.2026", "[eliminat] 25.12.2026"],
+    ["0251 123 456 12", "[eliminat] 12"],
+    ["021 123 45 67 3 circuite", "[eliminat] 3 circuite"],
+    ["+40 712 345 678 10 prize", "[eliminat] 10 prize"],
+    ["+40 (0)712 345 678", "[eliminat]"],
+    ["0040 712 345 678", "[eliminat]"],
+    ["00373 69 123 456", "[eliminat]"],
+    ["07 12 34 56 78", "[eliminat]"],
+    ["CNP 1900101 221144", "CNP [eliminat]"],
+    ["CNP 1 900101 221144", "CNP [eliminat]"],
+    ["cont ro49 aaaa 1b31 0075 9384 0000", "cont [eliminat]"],
+    ["02.12.26 10.30 s-a oprit", "02.12.26 10.30 s-a oprit"],
+    ["panouri de 720 600 550 W", "panouri de 720 600 550 W"],
+    ["trasee 0230 și 0400, 230 400 V", "trasee 0230 și 0400, 230 400 V"],
+    ["lungimi 100 200 300 400 500 m", "lungimi 100 200 300 400 500 m"],
+    ["25.12.2026 10:30:15, build 1.0.1 (2)", "25.12.2026 10:30:15, build 1.0.1 (2)"]
   ]
 }

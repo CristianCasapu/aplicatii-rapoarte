@@ -33,3 +33,14 @@ test('un rând care doar începe cu „at” nu trece drept cadru', () => {
 test('un rând dintr-un singur cuvânt, după tipul erorii, nu trece', () => {
   assert.equal(curataTehnic('StateError: client\nPopescu\nAdresa: Lungă 5'), 'StateError');
 });
+test('orice grupare obișnuită a unui telefon e scoasă, iar textul care urmează rămâne', () => {
+  const grupari = [[4, 3, 3], [4, 2, 2, 2], [3, 3, 2, 2], [3, 2, 3, 2], [3, 2, 2, 3], [4, 6], [3, 7], [10]];
+  for (const numar of ['0712345678', '0251123456', '0213456789', '0368123456'])
+    for (const grupare of grupari)
+      for (const separator of [' ', '.', '-', '/', '  '])
+        for (const dupa of ['', ' 10 prize', '. 25 de prize', ' 25.12.2026', ', 3 buc', '\n2 cabluri', ' 0,5 m']) {
+          let i = 0;
+          const scris = grupare.map((n) => numar.slice(i, (i += n))).join(separator);
+          assert.equal(curataText(scris + dupa), `[eliminat]${dupa}`);
+        }
+});
