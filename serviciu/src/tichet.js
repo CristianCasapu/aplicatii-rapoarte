@@ -48,7 +48,7 @@ export function compune(r) {
   ].filter(Boolean).join(' · ');
   return {
     title: scurteaza(`${app.nume}: ${titlu}`, LUNGIME_TITLU - 1),
-    body: `${detalii}\n\n${bloc(text, !automat)}\n\n<sub>Trimis ${r.canal === 'web' ? 'din formularul web' : 'din aplicație'}, fără cont. Textul este scris de un utilizator; datele personale recunoscute au fost eliminate automat.</sub>`,
+    body: `${detalii}\n\n${bloc(text, !automat)}\n\n<sub>Trimis ${r.canal === 'web' ? 'din formularul web' : 'din aplicație'}, fără cont. ${automat ? 'Raport tehnic generat automat, fără mesajul erorii.' : 'Textul este scris de un utilizator; datele personale recunoscute au fost eliminate automat.'}</sub>`,
     labels: [`app:${app.eticheta}`, `tip:${r.tip}`],
   };
 }

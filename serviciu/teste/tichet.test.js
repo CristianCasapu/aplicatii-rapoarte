@@ -46,3 +46,8 @@ test('tichetul spune versiunea, modelul și Android', () => {
   const { body } = tichet(raport());
   for (const x of ['1.0.1 (2)', 'Pixel 9', 'Android 16']) assert.ok(body.includes(x), x);
 });
+test('nota de sub raport spune corect cine a scris textul', () => {
+  assert.match(compune(raport()).body, /scris de un utilizator/);
+  assert.doesNotMatch(compune(eroare()).body, /scris de un utilizator/);
+  assert.match(compune(eroare()).body, /generat automat/);
+});

@@ -12,7 +12,7 @@ Dacă ai publicat din greșeală date personale, șterge-le din raport sau cere 
 
 ## Ce urmează
 
-Lucrăm la un formular direct în aplicații, care nu cere cont GitHub. Codul serviciului care va primi rapoartele este în [`serviciu/`](serviciu/), sub licența [MIT](LICENSE).
+Lucrăm la un formular direct în aplicații, care nu cere cont GitHub. Până apare în aplicația ta, poți folosi [formularul web](https://raport.cristiancasapu.ro/), tot fără cont. Codul serviciului care primește rapoartele este în [`serviciu/`](serviciu/), sub licența [MIT](LICENSE).
 
 ---
 
