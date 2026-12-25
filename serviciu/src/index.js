@@ -27,6 +27,7 @@ export class RegistruDurabil extends DurableObject {
 export default {
   fetch(cerere, env) {
     return raspunde(cerere, {
+      local: Boolean(env.GITHUB_API), // pus doar de testul cap-coadă, care merge prin http
       oprit: env.OPRIT === 'da' || !env.GITHUB_TOKEN,
       primeste: (raport, ip) => env.REGISTRU.get(env.REGISTRU.idFromName('registru')).primeste(raport, ip),
     });

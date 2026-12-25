@@ -31,8 +31,14 @@ async function citeste(cerere) {
   return new TextDecoder().decode(tot);
 }
 
-export async function raspunde(cerere, { primeste, oprit = false }) {
-  const { pathname, origin } = new URL(cerere.url);
+export async function raspunde(cerere, { primeste, oprit = false, local = false }) {
+  const adresa = new URL(cerere.url);
+  const { pathname, origin } = adresa;
+  if (adresa.protocol === 'http:' && !local) {
+    if (cerere.method === 'POST') return json(403, { eroare: 'https' });
+    adresa.protocol = 'https:';
+    return new Response(null, { status: 301, headers: { location: adresa.href } });
+  }
   if (pathname !== '/v1/rapoarte') {
     if (!Object.hasOwn(FISIERE, pathname)) return json(404, { eroare: 'negasit' });
     return cerere.method === 'GET' || cerere.method === 'HEAD' ? FISIERE[pathname]() : json(405, { eroare: 'metoda' }, { allow: 'GET' });

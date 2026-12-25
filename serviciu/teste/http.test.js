@@ -64,3 +64,13 @@ test('formularul web are politică strictă și nu poate fi pus în alt site', a
   assert.match(r.headers.get('content-security-policy'), /default-src 'none'.*frame-ancestors 'none'/);
   assert.match(await r.text(), /public/);
 });
+test('prin http simplu, paginile trec pe https, iar rapoartele sunt refuzate', async () => {
+  const { env, primite } = mediu();
+  const pagina = await raspunde(new Request('http://raport.exemplu.ro/?app=craciun'), env);
+  assert.equal(pagina.status, 301);
+  assert.equal(pagina.headers.get('location'), 'https://raport.exemplu.ro/?app=craciun');
+  const r = await raspunde(new Request('http://raport.exemplu.ro/v1/rapoarte', {
+    method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(raport()) }), env);
+  assert.equal(r.status, 403);
+  assert.equal(primite.length, 0);
+});

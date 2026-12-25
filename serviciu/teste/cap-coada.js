@@ -8,7 +8,9 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { raport, eroare } from './ajutor.js';
 
-const PORT = 8791;
+const PORT = await new Promise((g) => {
+  const s = createServer().listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => g(port)); });
+});
 const baza = `http://127.0.0.1:${PORT}`;
 const tichete = []; let pica = false;
 const github = createServer((q, r) => {
