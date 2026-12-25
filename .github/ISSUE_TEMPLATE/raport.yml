@@ -1,0 +1,49 @@
+name: Problemă sau idee / Bug or idea
+description: Raportează o problemă, o idee sau o întrebare despre o aplicație.
+labels: ["de-triat"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Raportul este public.** Nu scrie nume, adrese, telefoane, e-mailuri sau date ale clienților.
+        **This report is public.** Please leave out personal data.
+  - type: dropdown
+    id: aplicatie
+    attributes:
+      label: Aplicația / App
+      options:
+        - Calculator Cabluri
+        - ElectroCalc
+        - ElectroPrep
+        - Meteo Profesional
+        - Montaj PV
+        - Necesar Materiale
+        - Tablou electric
+        - Altă aplicație / Other
+    validations:
+      required: true
+  - type: dropdown
+    id: tip
+    attributes:
+      label: Despre ce este vorba / Type
+      options:
+        - Problemă / Bug
+        - Idee / Idea
+        - Întrebare / Question
+        - Altceva / Other
+    validations:
+      required: true
+  - type: textarea
+    id: mesaj
+    attributes:
+      label: Descrie pe scurt / Describe it
+      description: La o problemă, spune ce ai făcut, ce te așteptai să se întâmple și ce s-a întâmplat.
+    validations:
+      required: true
+  - type: input
+    id: versiune
+    attributes:
+      label: Versiunea aplicației și a sistemului Android / App and Android version
+      placeholder: "1.0.0, Android 16"
+    validations:
+      required: false
