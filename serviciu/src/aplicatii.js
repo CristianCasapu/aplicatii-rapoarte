@@ -3,7 +3,7 @@ export const APLICATII = {
   'ro.cristiancasapu.cabluri': { eticheta: 'cabluri', nume: 'Calculator Cabluri' },
   'ro.cristiancasapu.montajpv': { eticheta: 'montajpv', nume: 'Montaj PV' },
   'ro.cristiancasapu.tablou': { eticheta: 'tablou', nume: 'Tablou electric' },
-  'ro.cristiancasapu.pram': { eticheta: 'pram', nume: 'Generator PRAM' },
+  'ro.cristiancasapu.pram': { eticheta: 'pram', nume: 'PRAM' },
   'ro.cristiancasapu.vremea': { eticheta: 'vremea', nume: 'Meteo Profesional' },
   'ro.cristiancasapu.necesar': { eticheta: 'necesar', nume: 'Necesar Materiale' },
   'ro.cristiancasapu.craciun': { eticheta: 'craciun', nume: 'Crăciun fericit!' },

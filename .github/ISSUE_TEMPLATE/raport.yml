@@ -13,11 +13,13 @@ body:
       label: Aplicația / App
       options:
         - Calculator Cabluri
+        - Crăciun fericit!
         - ElectroCalc
         - ElectroPrep
         - Meteo Profesional
         - Montaj PV
         - Necesar Materiale
+        - PRAM
         - Tablou electric
         - Altă aplicație / Other
     validations:
