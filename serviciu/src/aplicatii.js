@@ -7,6 +7,7 @@ export const APLICATII = {
   'ro.cristiancasapu.vremea': { eticheta: 'vremea', nume: 'Meteo Profesional' },
   'ro.cristiancasapu.necesar': { eticheta: 'necesar', nume: 'Necesar Materiale' },
   'ro.cristiancasapu.craciun': { eticheta: 'craciun', nume: 'Crăciun fericit!' },
+  'ro.cristiancasapu.monitorpreturi': { eticheta: 'monitorpreturi', nume: 'Monitor prețuri' },
   'ro.ccii.electrocalc': { eticheta: 'electrocalc', nume: 'ElectroCalc' },
   'ro.electroprep.electroprep': { eticheta: 'electroprep', nume: 'ElectroPrep' },
 };
