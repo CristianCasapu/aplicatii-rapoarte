@@ -10,6 +10,7 @@ export const APLICATII = {
   'ro.cristiancasapu.monitorpreturi': { eticheta: 'monitorpreturi', nume: 'Monitor prețuri' },
   'ro.cristiancasapu.normativ': { eticheta: 'normativ', nume: 'Normativ I7 și NTE' },
   'ro.cristiancasapu.electrostats': { eticheta: 'electrostats', nume: 'ElectroStats' },
+  'ro.cristiancasapu.electrodosar': { eticheta: 'electrodosar', nume: 'ElectroDosar' },
   'ro.ccii.electrocalc': { eticheta: 'electrocalc', nume: 'ElectroCalc' },
   'ro.electroprep.electroprep': { eticheta: 'electroprep', nume: 'ElectroPrep' },
 };
