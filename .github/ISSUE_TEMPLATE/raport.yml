@@ -12,6 +12,7 @@ body:
     attributes:
       label: Aplicația / App
       options:
+        - Cadastru la îndemână
         - Calculator Cabluri
         - Crăciun fericit!
         - ElectroCalc
